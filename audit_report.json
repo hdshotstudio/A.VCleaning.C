@@ -1,0 +1,22 @@
+{
+  "entry_point_detected": "bot.py",
+  "python_files_total": 2,
+  "issues_detected": [
+    {
+      "path": "bot.py",
+      "issue": "Uses ApplicationBuilder (new python-telegram-bot v20+ API)"
+    },
+    {
+      "path": "bot.py",
+      "issue": "Has __main__ entrypoint"
+    }
+  ],
+  "files_fixed": [
+    "bot.py"
+  ],
+  "requirements": [
+    "python-telegram-bot==21.6",
+    "aiosqlite",
+    "python-dateutil==2.8.2"
+  ]
+}
