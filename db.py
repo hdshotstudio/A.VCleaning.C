@@ -5,7 +5,7 @@ from typing import Optional, List, Dict
 
 DB_FILE = "bookings.db"
 
-CREATE_BOOKINGS = \"\"\"
+CREATE_BOOKINGS = """
 CREATE TABLE IF NOT EXISTS bookings (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     user_id INTEGER NOT NULL,
